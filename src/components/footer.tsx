@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/lib/site";
 import type { Dict } from "@/i18n";
+import { DoctorAreaOnly } from "./doctor-only";
 
 export function Footer({ t }: { t: Dict }) {
   return (
@@ -12,8 +13,10 @@ export function Footer({ t }: { t: Dict }) {
         </div>
         <div className="flex flex-col">
           <Link className="py-2" href={`${t.prefix}/quiz`}>{t.footer.quiz}</Link>
-          <Link className="py-2" href={`${t.prefix}/doctors`}>{t.footer.doctors}</Link>
-          <Link className="py-2" href={`${t.prefix}/demo`}>{t.footer.demo}</Link>
+          <DoctorAreaOnly>
+            <Link className="py-2" href={`${t.prefix}/doctors`}>{t.footer.doctors}</Link>
+            <Link className="py-2" href={`${t.prefix}/demo`}>{t.footer.demo}</Link>
+          </DoctorAreaOnly>
           <Link className="py-2" href={`${t.prefix}/privacy`}>{t.footer.privacy}</Link>
         </div>
         <div className="flex flex-col">

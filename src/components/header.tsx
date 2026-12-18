@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 import type { Dict } from "@/i18n";
 import { LangSwitch } from "./lang-switch";
+import { DoctorAreaOnly } from "./doctor-only";
 
 export function Header({ t }: { t: Dict }) {
   return (
@@ -12,12 +13,14 @@ export function Header({ t }: { t: Dict }) {
           <span className="text-accent">.</span>
         </Link>
         <nav className="flex items-center gap-2 text-sm sm:gap-4">
-          <Link
-            href={`${t.prefix}/doctors`}
-            className="hidden text-muted hover:text-foreground sm:inline"
-          >
-            {t.nav.doctors}
-          </Link>
+          <DoctorAreaOnly>
+            <Link
+              href={`${t.prefix}/doctors`}
+              className="hidden text-muted hover:text-foreground sm:inline"
+            >
+              {t.nav.doctors}
+            </Link>
+          </DoctorAreaOnly>
           <LangSwitch lang={t.lang} label={t.switchLabel} title={t.switchTitle} />
           <Link
             href={`${t.prefix}/quiz`}
