@@ -7,7 +7,7 @@ export function Header() {
       <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-5">
         <Link href="/" className="text-lg font-semibold tracking-tight">
           {site.name.toLowerCase()}
-          <span className="text-clay">.</span>
+          <span className="text-accent">.</span>
         </Link>
         <nav className="flex items-center gap-5 text-sm">
           <Link href="/doctors" className="text-muted hover:text-foreground">

@@ -18,9 +18,9 @@ const messages: Msg[] = [
 
 export function ChatMock() {
   return (
-    <div className="mx-auto w-full max-w-sm rounded-[2.2rem] border border-black/10 bg-white p-3 shadow-xl shadow-clay/10">
-      <div className="flex items-center gap-3 rounded-t-[1.7rem] bg-sand px-4 py-3">
-        <div className="grid h-9 w-9 place-items-center rounded-full bg-clay text-sm font-semibold text-white">
+    <div className="mx-auto w-full max-w-sm rounded-[2.2rem] border border-black/10 bg-white p-3 shadow-xl shadow-accent/10">
+      <div className="flex items-center gap-3 rounded-t-[1.7rem] bg-soft px-4 py-3">
+        <div className="grid h-9 w-9 place-items-center rounded-full bg-accent text-sm font-semibold text-white">
           Д
         </div>
         <div>
@@ -31,7 +31,7 @@ export function ChatMock() {
       <div className="flex flex-col gap-2 px-2 py-4 text-sm">
         {messages.map((m, i) =>
           m.from === "sys" ? (
-            <div key={i} className="mx-auto rounded-full bg-sand px-3 py-1 text-xs text-muted">
+            <div key={i} className="mx-auto rounded-full bg-soft px-3 py-1 text-xs text-muted">
               {m.text}
             </div>
           ) : (
@@ -40,7 +40,7 @@ export function ChatMock() {
               className={
                 m.from === "me"
                   ? "ml-auto max-w-[80%] rounded-2xl rounded-br-md bg-foreground px-3 py-2 text-background"
-                  : "mr-auto max-w-[85%] rounded-2xl rounded-bl-md bg-sand px-3 py-2"
+                  : "mr-auto max-w-[85%] rounded-2xl rounded-bl-md bg-soft px-3 py-2"
               }
             >
               {m.text}

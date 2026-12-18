@@ -3,7 +3,7 @@ import { site } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="border-t border-black/5 bg-sand/60">
+    <footer className="border-t border-black/5 bg-soft/60">
       <div className="mx-auto grid max-w-5xl gap-6 px-5 py-10 text-sm text-muted sm:grid-cols-3">
         <div>
           <div className="font-semibold text-foreground">{site.name}</div>

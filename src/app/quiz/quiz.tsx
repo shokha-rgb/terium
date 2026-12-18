@@ -102,9 +102,9 @@ export function Quiz() {
 
   return (
     <div className="mx-auto max-w-xl">
-      <div className="h-1.5 w-full rounded-full bg-sand">
+      <div className="h-1.5 w-full rounded-full bg-soft">
         <div
-          className="h-1.5 rounded-full bg-clay transition-all"
+          className="h-1.5 rounded-full bg-accent transition-all"
           style={{ width: `${(step / questions.length) * 100}%` }}
         />
       </div>
@@ -121,7 +121,7 @@ export function Quiz() {
               key={o.label}
               onClick={() => choose(o.label)}
               className={`rounded-2xl border px-5 py-4 text-left transition ${
-                on ? "border-clay bg-clay/10" : "border-black/10 bg-white hover:border-clay/50"
+                on ? "border-accent bg-accent/10" : "border-black/10 bg-white hover:border-accent/50"
               }`}
             >
               {o.label}
@@ -227,7 +227,7 @@ function Result({
           href={site.waitlistUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-6 inline-block rounded-full bg-clay px-6 py-3 font-medium text-white hover:bg-clay-dark"
+          className="mt-6 inline-block rounded-full bg-accent px-6 py-3 font-medium text-white hover:bg-accent-dark"
         >
           Встать в лист ожидания
         </a>

@@ -56,13 +56,13 @@ export default function Home() {
     <>
       <section className="mx-auto grid max-w-5xl items-center gap-12 px-5 pb-16 pt-12 md:grid-cols-2 md:pt-20">
         <div>
-          <p className="inline-block rounded-full bg-sand px-3 py-1 text-xs font-medium text-clay-dark">
+          <p className="inline-block rounded-full bg-soft px-3 py-1 text-xs font-medium text-accent-dark">
             Скоро в Алматы · лист ожидания открыт
           </p>
           <h1 className="mt-5 text-4xl font-semibold leading-[1.1] tracking-tight sm:text-5xl">
             Покажи кожу дерматологу.
             <br />
-            <span className="text-clay">Анонимно.</span>
+            <span className="text-accent">Анонимно.</span>
           </h1>
           <p className="mt-5 max-w-md text-lg text-muted">
             Без записи, очередей и неловких разговоров. Пишешь в чат, отправляешь
@@ -71,7 +71,7 @@ export default function Home() {
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Link
               href="/quiz"
-              className="rounded-full bg-clay px-6 py-3 font-medium text-white hover:bg-clay-dark"
+              className="rounded-full bg-accent px-6 py-3 font-medium text-white hover:bg-accent-dark"
             >
               Пройти тест кожи
             </Link>
@@ -79,7 +79,7 @@ export default function Home() {
               href={site.waitlistUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full border border-black/15 px-6 py-3 font-medium hover:bg-sand"
+              className="rounded-full border border-black/15 px-6 py-3 font-medium hover:bg-soft"
             >
               В лист ожидания
             </a>
@@ -91,13 +91,13 @@ export default function Home() {
         <ChatMock />
       </section>
 
-      <section className="bg-sand/60">
+      <section className="bg-soft/60">
         <div className="mx-auto max-w-5xl px-5 py-16">
           <h2 className="text-3xl font-semibold tracking-tight">Как это работает</h2>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {steps.map((s, i) => (
               <div key={s.title} className="rounded-3xl bg-white p-6">
-                <div className="text-sm font-semibold text-clay">0{i + 1}</div>
+                <div className="text-sm font-semibold text-accent">0{i + 1}</div>
                 <h3 className="mt-3 text-lg font-semibold">{s.title}</h3>
                 <p className="mt-2 text-muted">{s.text}</p>
               </div>
@@ -144,7 +144,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-sand/60">
+      <section className="bg-soft/60">
         <div className="mx-auto max-w-3xl px-5 py-16">
           <h2 className="text-3xl font-semibold tracking-tight">Вопросы</h2>
           <div className="mt-8 divide-y divide-black/10">
@@ -172,7 +172,7 @@ export default function Home() {
           href={site.waitlistUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-8 inline-block rounded-full bg-clay px-8 py-4 font-medium text-white hover:bg-clay-dark"
+          className="mt-8 inline-block rounded-full bg-accent px-8 py-4 font-medium text-white hover:bg-accent-dark"
         >
           Встать в лист ожидания
         </a>

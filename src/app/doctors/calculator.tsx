@@ -20,7 +20,7 @@ export function Calculator() {
           max={20}
           value={perDay}
           onChange={(e) => setPerDay(Number(e.target.value))}
-          className="mt-2 w-full accent-[#c8795a]"
+          className="mt-2 w-full accent-[#2f7a68]"
         />
       </label>
       <label className="mt-4 block text-sm text-background/70">
@@ -31,7 +31,7 @@ export function Calculator() {
           max={30}
           value={days}
           onChange={(e) => setDays(Number(e.target.value))}
-          className="mt-2 w-full accent-[#c8795a]"
+          className="mt-2 w-full accent-[#2f7a68]"
         />
       </label>
       <div className="mt-6 text-sm text-background/60">Ваш доход в месяц</div>
