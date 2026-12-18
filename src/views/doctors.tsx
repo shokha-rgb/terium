@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { doctorContact } from "@/lib/site";
 import type { Dict } from "@/i18n";
 import { Calculator } from "./calculator";
 
@@ -31,20 +31,22 @@ export function DoctorsView({ t }: { t: Dict }) {
           <div className="mt-4 rounded-3xl bg-soft p-6 sm:mt-5">
             <h3 className="font-semibold">{d.pilotTitle}</h3>
             <p className="mt-1 text-muted">{d.pilotText}</p>
-            <a
-              href={site.doctorContactUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 block rounded-full bg-accent px-6 py-3.5 text-center font-medium text-white hover:bg-accent-dark sm:inline-block"
-            >
-              {d.pilotCta}
-            </a>
-            <Link
-              href={`${t.prefix}/demo/doctor`}
-              className="mt-3 block rounded-full border border-black/15 bg-white px-6 py-3.5 text-center font-medium sm:ml-3 sm:mt-4 sm:inline-block"
-            >
-              {d.demoCta}
-            </Link>
+            <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <a
+                href={doctorContact(d.waText)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full bg-accent px-6 py-3.5 text-center font-medium text-white hover:bg-accent-dark"
+              >
+                {d.pilotCta}
+              </a>
+              <Link
+                href={`${t.prefix}/demo/doctor`}
+                className="rounded-full border border-black/15 bg-white px-6 py-3.5 text-center font-medium hover:border-black/30"
+              >
+                {d.demoCta}
+              </Link>
+            </div>
           </div>
         </div>
       </section>
