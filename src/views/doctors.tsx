@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/lib/site";
 import type { Dict } from "@/i18n";
 import { Calculator } from "./calculator";
@@ -38,6 +39,12 @@ export function DoctorsView({ t }: { t: Dict }) {
             >
               {d.pilotCta}
             </a>
+            <Link
+              href={`${t.prefix}/demo/doctor`}
+              className="mt-3 block rounded-full border border-black/15 bg-white px-6 py-3.5 text-center font-medium sm:ml-3 sm:mt-4 sm:inline-block"
+            >
+              {d.demoCta}
+            </Link>
           </div>
         </div>
       </section>

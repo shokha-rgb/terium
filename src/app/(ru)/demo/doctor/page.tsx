@@ -1,0 +1,10 @@
+import type { Metadata } from "next";
+import { DoctorApp } from "@/demo/doctor";
+import { getDict } from "@/i18n";
+
+const t = getDict("ru");
+export const metadata: Metadata = { title: t.meta.demoTitle, robots: { index: false } };
+
+export default function Page() {
+  return <DoctorApp lang="ru" prefix={""} />;
+}

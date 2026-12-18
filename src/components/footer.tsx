@@ -13,6 +13,7 @@ export function Footer({ t }: { t: Dict }) {
         <div className="flex flex-col">
           <Link className="py-2" href={`${t.prefix}/quiz`}>{t.footer.quiz}</Link>
           <Link className="py-2" href={`${t.prefix}/doctors`}>{t.footer.doctors}</Link>
+          <Link className="py-2" href={`${t.prefix}/demo`}>{t.footer.demo}</Link>
           <Link className="py-2" href={`${t.prefix}/privacy`}>{t.footer.privacy}</Link>
         </div>
         <div className="flex flex-col">
